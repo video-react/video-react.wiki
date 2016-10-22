@@ -1,5 +1,3 @@
-# System Design of the Video-React player component
-
 ## Components
 
 The `Video-React` player component is built on top of the React components architecture. The player component and all control components inherit from the React.Component class.
